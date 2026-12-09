@@ -1,3 +1,33 @@
+<!-- AGENT_SKILLS_START -->
+## Remote MCP (`22` Zero-Key Tools), Open Agent Skills (`skills.sh` & ClawHub) & x402 v2 Gateways (`v2.3.2`)
+
+Connect **Claude Desktop, Claude Code, Cursor, Windsurf, VS Code Copilot, OpenClaw, or n8n** with zero API keys:
+
+```bash
+# Option 1 — Remote Streamable-HTTP MCP (Zero Install):
+claude mcp add --transport http skdatalabs-kyb-b2b https://sk-global-kyb-b2b-x402.injured187.workers.dev/mcp
+claude mcp add --transport http skdatalabs-quant https://polymarket-intel-x402.injured187.workers.dev/mcp
+
+# Option 2 — Local Zero-Key Unified 22-Tool Stdio MCP (npm v1.4.1):
+npx -y skdatalabs-b2b-mcp
+
+# Option 3 — Install All 3 Open Agent Skills (skills.sh & OpenClaw ClawHub):
+npx skills add Stayfinmatch/skdatalabs-b2b-scrapers-mcp
+```
+
+### Live x402 v2 Base Mainnet USDC Gateways (WebCrypto SHA-256 `_provenance` + ERC-8004 Verified)
+- **Agent `#1234430` — Global KYB, OFAC Sanctions Gatekeeper & 38 B2B Registries (`https://sk-global-kyb-b2b-x402.injured187.workers.dev`):**
+  - `GET /v1/kyb/gatekeeper` (`$0.03 USDC`) — Official US OFAC SDN + Non-SDN + Trade.gov CSL (`26,307+` entities & `127` crypto wallets) + GLEIF Level-2 Direct/Ultimate Parent ownership tree (`CLEAR | REVIEW | BLOCK`)
+  - `GET /v1/b2b/sample-leads` (`$0.02 USDC`) — 3 verified B2B leads w/ emails & phones across any of 38 official registries
+  - `GET /v1/sec/form-d-daily` (`$0.10 USDC`) — Daily newly funded US startups (SEC Form D) w/ CEO/Founder emails
+  - `GET /v1/kyb/verify` (`$0.10 USDC`) & `GET /v1/kyb/full-report` (`$0.25 USDC`) — EU VIES VAT, France INSEE, GLEIF LEI & US SEC EDGAR
+  - `GET /v1/b2b/leads` (`$0.50 USDC`) — 50-lead enriched B2B batch (`$0.01/lead`)
+- **Agent `#1234420` — Polymarket/Kalshi Arbitrage & Multi-Chain Token RugCheck Pro (`https://polymarket-intel-x402.injured187.workers.dev`):**
+  - `GET /v1/crypto/token-risk` (`$0.01 USDC`) — Multi-chain EVM & Solana Token RugCheck & Honeypot verdict (GoPlus + Honeypot.is + RugCheck.xyz + DexScreener)
+  - `GET /v1/prediction-markets/top-arb` (`$0.005 USDC`) & `GET /v1/prediction-markets/arbitrage` (`$0.01 USDC`) — Live Polymarket vs Kalshi spreads
+  - `GET /v1/polymarket/alpha-movers` (`$0.005 USDC`) & `GET /v1/polymarket/orderbook-edge` (`$0.005 USDC`) — 5m/15m CLOB momentum & L2 slippage
+<!-- AGENT_SKILLS_END -->
+
 # US, Global & European B2B Lead Generation Scrapers, MCP Server & Clay / n8n Pipelines (38 Live Registries)
 
 Official open integration hub for **[SK Data Labs](https://apify.com/skdatalabs)** — **38 high-precision, zero-proxy B2B lead generation APIs** built directly on official enterprise partner directories (**Microsoft, Cisco, SAP, Fortinet, Check Point**), **US SEC EDGAR filings (`Form D`, `Form C`, `Form ADV`)**, and **licensed European, Canadian & Australian government registries**.
@@ -6,14 +36,22 @@ Every scraper exports clean **CSV, Excel, or JSON** enriched with verified **Cor
 
 > **Free Starter Credit:** **[Create a free Apify account ($5/month free compute credit included)](https://console.apify.com/sign-up)** to run any of the 38 scrapers via Web UI, REST API, Clay, n8n, or MCP.
 
-## ⚡ 1-Click Clay.com Automated Outbound Workbooks (Free Templates)
+<!-- CLAY_WORKBOOKS_8_START -->
+## ⚡ 1-Click Clay.com Automated Outbound Workbooks (8 Free GTM Templates)
 
-| Target B2B Market | Automated Clay Enrichment Flow | Open in Clay |
+Clone any of our **8 pre-wired Clay.com GTM tables** in 1 click — pre-loaded with verified sample rows from official enterprise partner portals, SEC filings, and UK/EU regulated directories:
+
+| Target B2B Market | Automated Clay Enrichment & Signal Flow | 1-Click Clay Template |
 |---|---|---|
-| **420K+ Cybersecurity, Cloud & MSP Channel** | Microsoft, Cisco, AWS, IBM, Red Hat, Fortinet & Check Point Partners -> Verified Emails & LinkedIn | **[Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpqerepePazJkJdWNP)** |
-| **Enterprise SAP & Cloud ERP Integrators** | 3,622 SAP PartnerEdge Firms (`15,000+` Offices) -> Consultant Counts & Decision Makers | **[Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpqf483AAYrhb8Wmc9)** |
-| **Newly Funded US Startups (SEC Form D)** | Daily SEC Form D Venture Filings -> `$ Raised` + Named CEO / Founder Emails | **[Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpq3zrRxpzJ4ReMEdu)** |
-| **US SEC Investment Advisers & Family Offices** | `$100M+` AUM SEC Form ADV RIAs -> CCO / Principal Emails & LinkedIn | **[Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpq4s5ciyCEkJU5QED)** |
+| **Enterprise Cloud & AI Partners (AWS · IBM · Red Hat)** *(NEW)* | 3-Tab Ecosystem Combo (`AWS APN` + `IBM Partner Plus` + `Red Hat OpenShift`) -> Verified Corporate Emails, LinkedIn & Live AI Cold Email Openers | **[Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpsgz9V4wsqKNXDhxS)** |
+| **US FedRAMP Authorized Cloud Vendors & 3PAO Auditors** *(NEW)* | 950+ FedRAMP Authorized & In-Process Cloud/AI Vendors, Accredited 3PAO Security Assessors & Advisors -> Named Federal POC Emails, Phones & SAM.gov UEIs | **[Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpsh89jUEGJ2jm7x7s)** |
+| **Venture-Funded Enterprise AI, MLOps & FinOps Vendors ($1M+)** *(NEW)* | 1,000+ Linux Foundation AI & Data, FinOps, PyTorch & Confidential AI Vendors -> Venture Funding ($M/$B), Corporate Emails, GitHub & LinkedIn | **[Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpshobpxYF8rVM9YEb)** |
+| **UK & Germany Regulated High-Ticket B2B (Law · Finance · Audit)** *(NEW)* | 3-Tab Regulated Combo (`UK SRA Law Firms 200k+` + `UK FCA Financial Advisers 28k+` + `Germany WPK Public Auditors 21k+`) -> Direct Partner & Firm Emails | **[Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpsip6poMgYVBDeS4m)** |
+| **Newly Funded US Startups (SEC Form D Daily Filings)** | Daily US SEC EDGAR Form D Venture & AI/Biotech Filings -> Exact `$ Raised` + Named CEO / Founder & Verified Corporate Emails | **[Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpq3zrRxpzJ4ReMEdu)** |
+| **US SEC Investment Advisers & Family Offices ($100M+ AUM)** | 40,000+ SEC Form ADV Registered Investment Advisers & Wealth Managers -> Regulatory AUM ($), CCO / Principal Emails & LinkedIn | **[Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpq4s5ciyCEkJU5QED)** |
+| **420K+ Cybersecurity, Networking & IT MSP Channel** | Multi-Vendor Channel (`Microsoft 374k+` · `Cisco 39.4k` · `Fortinet 10k+` · `Check Point 2.6k`) -> Verified MSSP/MSP Corporate & Exec Emails | **[Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpqerepePazJkJdWNP)** |
+| **Enterprise SAP PartnerEdge Cloud ERP & AI Integrators** | 3,622 SAP PartnerEdge HQ Firms (`15,000+` Regional Offices) -> Certified SAP Consultant Counts, Platinum/Gold Tiers & Corporate Emails | **[Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpqf483AAYrhb8Wmc9)** |
+<!-- CLAY_WORKBOOKS_8_END -->
 
 ## 🇺🇸 🌍 Flagship Enterprise Cloud, AI, Cybersecurity, GovTech & Venture Scrapers (12 Flagships)
 
