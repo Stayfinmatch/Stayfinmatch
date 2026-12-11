@@ -143,3 +143,13 @@ Includes **14 dedicated AI Agent tools** (`search_microsoft_partners`, `search_c
 - **npm n8n Node:** [https://www.npmjs.com/package/n8n-nodes-skdatalabs](https://www.npmjs.com/package/n8n-nodes-skdatalabs)
 - **Hugging Face Datasets (38):** [https://huggingface.co/SkDataLabs](https://huggingface.co/SkDataLabs)
 - **Apify Storefront (38 Actors):** [https://apify.com/skdatalabs](https://apify.com/skdatalabs)
+
+
+## Wave 4 Flagship Fresh-Signal & Regulatory Actors (Batch-Array MCP Ready)
+
+- **[US Commercial Building, Solar & HVAC Permits + Contractor Emails](https://apify.com/skdatalabs/us-commercial-building-permits-leads)** (`skdatalabs/us-commercial-building-permits-leads`) — Fresh `$100K+` commercial construction, solar PV/battery, EV-charging & HVAC permits across NYC, Chicago, Seattle, Austin, LA & SF enriched with verified General Contractor websites, `estimating@` / `bids@` / `info@` emails, phones & LinkedIn.
+  - Hosted MCP: `https://mcp.apify.com/?actors=skdatalabs/us-commercial-building-permits-leads`
+  - Sample Dataset: `https://huggingface.co/datasets/SkDataLabs/us-commercial-building-permits-leads`
+- **[FDA 510(k) MedTech Clearances, US Importers & KYB Emails](https://apify.com/skdatalabs/fda-510k-medtech-clearances-kyb)** (`skdatalabs/fda-510k-medtech-clearances-kyb`) — Newly cleared US FDA 510(k) medical devices, US Initial Importers, Foreign Exporters (`DE`, `CH`, `IL`, `JP`) & Contract Manufacturers stitched with FEI IDs, GLEIF/OFAC KYB verdicts, mandatory 21 CFR 807.40 US-Agent emails & corporate contacts.
+  - Hosted MCP: `https://mcp.apify.com/?actors=skdatalabs/fda-510k-medtech-clearances-kyb`
+  - Sample Dataset: `https://huggingface.co/datasets/SkDataLabs/fda-510k-medtech-clearances-kyb`
