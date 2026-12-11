@@ -5,7 +5,7 @@ Connect **Claude Desktop, Claude Code, Cursor, Windsurf, VS Code Copilot, OpenCl
 
 ```bash
 # Option 1 — Remote Streamable-HTTP MCP (Zero Install):
-claude mcp add --transport http skdatalabs-kyb-b2b https://sk-global-kyb-b2b-x402.injured187.workers.dev/mcp
+claude mcp add --transport http skdatalabs-kyb-b2b https://api.skdatalabs.com/mcp
 claude mcp add --transport http skdatalabs-quant https://polymarket-intel-x402.injured187.workers.dev/mcp
 
 # Option 2 — Local Zero-Key Unified 22-Tool Stdio MCP (npm v1.4.1):
@@ -16,7 +16,7 @@ npx skills add Stayfinmatch/skdatalabs-b2b-scrapers-mcp
 ```
 
 ### Live x402 v2 Base Mainnet USDC Gateways (WebCrypto SHA-256 `_provenance` + ERC-8004 Verified)
-- **Agent `#1234430` — Global KYB, OFAC Sanctions Gatekeeper & 38 B2B Registries (`https://sk-global-kyb-b2b-x402.injured187.workers.dev`):**
+- **Agent `#1234430` — Global KYB, OFAC Sanctions Gatekeeper & 38 B2B Registries (`https://api.skdatalabs.com`):**
   - `GET /v1/kyb/gatekeeper` (`$0.03 USDC`) — Official US OFAC SDN + Non-SDN + Trade.gov CSL (`26,307+` entities & `127` crypto wallets) + GLEIF Level-2 Direct/Ultimate Parent ownership tree (`CLEAR | REVIEW | BLOCK`)
   - `GET /v1/b2b/sample-leads` (`$0.02 USDC`) — 3 verified B2B leads w/ emails & phones across any of 38 official registries
   - `GET /v1/sec/form-d-daily` (`$0.10 USDC`) — Daily newly funded US startups (SEC Form D) w/ CEO/Founder emails
@@ -136,7 +136,7 @@ Includes **14 dedicated AI Agent tools** (`search_microsoft_partners`, `search_c
 
 ## Agentic Web3 x402 & ERC-8004 Institutional KYB API (Base Mainnet USDC)
 
-- **x402 v2 Instant KYB & B2B Verification Gateway:** [https://sk-global-kyb-b2b-x402.injured187.workers.dev](https://sk-global-kyb-b2b-x402.injured187.workers.dev) ([`/llms.txt`](https://sk-global-kyb-b2b-x402.injured187.workers.dev/llms.txt) | [`/openapi.json`](https://sk-global-kyb-b2b-x402.injured187.workers.dev/openapi.json))
+- **x402 v2 Instant KYB & B2B Verification Gateway:** [https://api.skdatalabs.com](https://api.skdatalabs.com) ([`/llms.txt`](https://api.skdatalabs.com/llms.txt) | [`/openapi.json`](https://api.skdatalabs.com/openapi.json))
 - **ERC-8004 On-Chain Verified Agent Identity (`#1234430` on Base):** [https://www.8004scan.io/agents/8453/1234430](https://www.8004scan.io/agents/8453/1234430)
 - **Full Engineering & Outbound Playbook (Medium):** [B2B Lead Generation from Official Registries, MCP & n8n Guide (2026–2027)](https://medium.com/@stayfin/b2b-lead-generation-official-registries-mcp-n8n-guide-2026-2027-69ede7ca6282)
 - **npm MCP Server:** [https://www.npmjs.com/package/skdatalabs-b2b-mcp](https://www.npmjs.com/package/skdatalabs-b2b-mcp)
