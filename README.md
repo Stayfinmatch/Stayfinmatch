@@ -10,7 +10,7 @@ Institutional compliance telemetry, official government B2B buying-trigger datas
 | :--- | :--- | :--- | :--- |
 | **1. SKVerity Payment Firewall**<br>*(ERC-8004 `#1234430`)* | CFOs, OTC / PayFi desks, Accounts Payable & Treasury payment bots | `https://api.skdatalabs.com/mcp/kyb`<br>*(Pure KYB, 9-chain USDT Freeze, IBAN/VIES & OFAC)* | [Live KYB Checker](https://api.skdatalabs.com/) · [USDT Guard](https://skdatalabs.com/usdt-firewall) |
 | **2. SK Data Labs B2B Datasets**<br>*(46 Official Gov/Cloud Registries)* | Freight brokers, RevOps, Clay / n8n teams & outbound AI SDRs | `https://api.skdatalabs.com/mcp/b2b`<br>*(Pure FMCSA Brokers, SEC Form D Startups & 46 Registries)* | [$5 Micro & $49 CSV Packs](https://api.skdatalabs.com/packs) · [Clay Hub](https://api.skdatalabs.com/clay) |
-| **3. SKArbitra Quant Trader**<br>*(ERC-8004 `#1234420` · **$0 API Fee**)* | Polymarket CLOB V2 traders, 5m/15m snipers & Solana/EVM DEX bots | `https://polymarket-intel-x402.injured187.workers.dev/mcp`<br>Local Signer: `npx -y skarbitra-mcp` | [Quant Terminal ($0)](https://skdatalabs.com/arbitrage) · [GitHub Bot](https://github.com/Stayfinmatch/polymarket-kalshi-arbitrage-bot-template) |
+| **3. SKArbitra Quant Trader**<br>*(ERC-8004 `#1234420` · **$0 API Fee**)* | Polymarket CLOB V2 traders, 5m/15m snipers & Solana/EVM DEX bots | `https://polymarket-intel-x402.injured187.workers.dev/mcp`<br>Zero-Custody (`0 bps` Polymarket fee) | [Quant Terminal ($0)](https://skdatalabs.com/arbitrage) · [GitHub Bot](https://github.com/Stayfinmatch/polymarket-kalshi-arbitrage-bot-template) |
 
 ## Unified Pricing & Autonomous Agent Super-Funnel (Single Source of Truth)
 
