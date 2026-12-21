@@ -1,9 +1,10 @@
 # Stefan Kachevskii (`Stayfinmatch`) — SK Data Labs
 
 [![Combined npm Downloads](https://img.shields.io/badge/Total_npm_Downloads-11%2C435-cb3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/~skdatalabs)
-[![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.Stayfinmatch-0f766e?style=for-the-badge)](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.Stayfinmatch/skdatalabs-b2b-mcp)
+[![MCP Connector Card](https://img.shields.io/badge/MCP_Connector-io.github.Stayfinmatch-0f766e?style=for-the-badge)](https://glama.ai/mcp/connectors/io.github.Stayfinmatch/skdatalabs-b2b-mcp)
 [![Hugging Face Datasets](https://img.shields.io/badge/Hugging_Face-50_Public_Datasets-f59e0b?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/SkDataLabs)
-[![Base ERC-8004 Proof](https://img.shields.io/badge/Base_ERC--8004-%231234430_%7C_%231234420-8b5cf6?style=for-the-badge)](https://api.skdatalabs.com/v1/agent/proof)
+[![SKVerity ERC-8004](https://img.shields.io/badge/Base_ERC--8004-%231234430_SKVerity-8b5cf6?style=for-the-badge)](https://8004scan.io/agents/base/1234430)
+[![SKArbitra ERC-8004](https://img.shields.io/badge/Base_ERC--8004-%231234420_SKArbitra-10b981?style=for-the-badge)](https://8004scan.io/agents/base/1234420)
 
 Open-source **zero-dependency pre-execution security firewalls**, authoritative government & regulated-profession B2B data connectors (**46 primary registries**), and **100% zero-custody** agentic market-intelligence servers.
 
@@ -27,14 +28,14 @@ Open-source **zero-dependency pre-execution security firewalls**, authoritative 
 | **SK Data Labs (`b2b`)** | 46 primary government & statutory registries (`SEC EDGAR Form D`, `USDOT FMCSA`, `CMS NPI 7M+`, `USAspending`, `UK SRA/FCA/ARB/BACP`, `DE/FR/CH/NL/AT` boards) + [50 Hugging Face Datasets](https://huggingface.co/SkDataLabs) | `https://b2b.skdatalabs.com/mcp/b2b` | [b2b.skdatalabs.com/docs](https://b2b.skdatalabs.com/docs) |
 | **SKArbitra (`trade`)** | Public `$0.00` Polymarket CLOB V2 (`pUSD`) unsigned order templates (`0 bps` surcharge), NegRisk cross-venue spread scanner & router-allowlist EVM DEX quotes (`Velora Augustus v6.2`, `KyberSwap MetaAggregationRouterV2`) | `https://trade.skdatalabs.com/mcp` | [trade.skdatalabs.com](https://trade.skdatalabs.com) |
 
-## Quick Verify (Zero-Key Reproducibility)
+## Quick Verify (Zero-Key CLI & Registry Proofs)
 
 ```bash
 # 1. Run zero-dependency Solana SPL & Token-2022 binary TLV unit test suite (7/7 Node TAP tests)
 git clone https://github.com/Stayfinmatch/solana-agent-preflight-guard.git && cd solana-agent-preflight-guard && npm test
 
-# 2. Verify zero-custody Trading Worker, ERC-8004 on-chain proof & deterministic KYB sample fixture
-curl -sS https://trade.skdatalabs.com/health
+# 2. Verify latest v2.6.0 Official MCP Registry record, ERC-8004 cryptographic proof & deterministic KYB fixture
+curl -sS "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.Stayfinmatch/skdatalabs-b2b-mcp&version=latest"
 curl -sS https://api.skdatalabs.com/v1/agent/proof
 curl -sS "https://kyb.skdatalabs.com/v1/kyb/sanctions-check?sample=1"
 ```
