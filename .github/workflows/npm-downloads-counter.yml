@@ -1,0 +1,57 @@
+name: Refresh Combined npm Downloads Counter
+
+on:
+  schedule:
+    - cron: '0 */12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-badge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Query official api.npmjs.org & update combined badge
+        run: |
+          python3 - << 'EOF'
+          import json, re, urllib.parse, urllib.request
+          from pathlib import Path
+
+          pkgs = [
+              "skdatalabs-b2b-mcp",
+              "skarbitra-mcp",
+              "solana-agent-preflight-guard",
+              "plugin-skarbitra",
+              "n8n-nodes-skdatalabs",
+          ]
+          total = 0
+          for p in pkgs:
+              try:
+                  u = f"https://api.npmjs.org/downloads/point/2024-01-01:2029-12-31/{p}"
+                  with urllib.request.urlopen(u, timeout=15) as r:
+                      total += int(json.loads(r.read().decode()).get("downloads", 0))
+              except Exception:
+                  pass
+          label = urllib.parse.quote(f"{total:,}")
+          new_badge = f"https://img.shields.io/badge/Total_npm_Downloads-{label}-cb3837?style=for-the-badge&logo=npm&logoColor=white"
+          rd = Path("README.md")
+          txt = rd.read_text(encoding="utf-8")
+          updated = re.sub(
+              r"https://img\.shields\.io/badge/Total_npm_Downloads-[^)\s]+",
+              new_badge,
+              txt,
+          )
+          if updated != txt:
+              rd.write_text(updated, encoding="utf-8")
+          EOF
+      - name: Commit updated total if changed
+        run: |
+          if [ -n "$(git status --porcelain README.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "chore(stats): auto-refresh combined npm downloads badge [skip ci]"
+            git push
+          fi
