@@ -1,9 +1,9 @@
 # Stefan Kachevskii (`Stayfinmatch`) — SK Data Labs
 
 [![Combined npm Downloads](https://img.shields.io/badge/Total_npm_Downloads-11%2C435-cb3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/~skdatalabs)
-[![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.Stayfinmatch-0f766e?style=for-the-badge)](https://registry.modelcontextprotocol.io)
+[![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.Stayfinmatch-0f766e?style=for-the-badge)](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.Stayfinmatch/skdatalabs-b2b-mcp)
 [![Hugging Face Datasets](https://img.shields.io/badge/Hugging_Face-50_Public_Datasets-f59e0b?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/SkDataLabs)
-[![SKVerity ERC-8004](https://img.shields.io/badge/Base_ERC--8004-%231234430_%7C_%231234420-8b5cf6?style=for-the-badge)](https://kyb.skdatalabs.com/packs)
+[![Base ERC-8004 Proof](https://img.shields.io/badge/Base_ERC--8004-%231234430_%7C_%231234420-8b5cf6?style=for-the-badge)](https://api.skdatalabs.com/v1/agent/proof)
 
 Open-source **zero-dependency pre-execution security firewalls**, authoritative government & regulated-profession B2B data connectors (**46 primary registries**), and **100% zero-custody** agentic market-intelligence servers.
 
@@ -21,10 +21,10 @@ Open-source **zero-dependency pre-execution security firewalls**, authoritative 
 
 ## Modular 3-Worker Production Infrastructure
 
-| Domain & Worker | Protocol Standards & Authoritative Data Coverage | Streamable-HTTP MCP | Live Docs & Discovery |
+| Domain & Worker | Protocol Standards & Authoritative Data Coverage | Streamable-HTTP MCP | Live Docs & Spec |
 | :--- | :--- | :--- | :--- |
-| **SKVerity (`kyb`)** | 9-chain USDT/USDC freeze preflight (`EVM`, `Solana SPL & Token-2022 TLV`, `TRON`), `Starknet SNIP-6`, `Celo`, `Circle Arc`, deterministic `ISO-13616 IBAN MOD-97`, `EU VIES VAT`, `GLEIF LEI` & `OFAC SDN` (`x402 v2`) | `https://kyb.skdatalabs.com/mcp/kyb` | [kyb.skdatalabs.com](https://kyb.skdatalabs.com/packs) |
-| **SK Data Labs (`b2b`)** | 46 primary government & statutory registries (`SEC EDGAR Form D`, `USDOT FMCSA`, `CMS NPI 7M+`, `USAspending`, `UK SRA/FCA/ARB/BACP`, `DE/FR/CH/NL/AT` boards) + [50 Hugging Face Datasets](https://huggingface.co/SkDataLabs) | `https://b2b.skdatalabs.com/mcp/b2b` | [b2b.skdatalabs.com](https://b2b.skdatalabs.com/packs) |
+| **SKVerity (`kyb`)** | 9-chain USDT/USDC freeze preflight (`EVM`, `Solana SPL & Token-2022 TLV`, `TRON`), `Starknet SNIP-6`, `Celo`, `Circle Arc`, deterministic `ISO-13616 IBAN MOD-97`, `EU VIES VAT`, `GLEIF LEI` & `OFAC SDN` (`x402 v2`) | `https://kyb.skdatalabs.com/mcp/kyb` | [kyb.skdatalabs.com/docs](https://kyb.skdatalabs.com/docs) |
+| **SK Data Labs (`b2b`)** | 46 primary government & statutory registries (`SEC EDGAR Form D`, `USDOT FMCSA`, `CMS NPI 7M+`, `USAspending`, `UK SRA/FCA/ARB/BACP`, `DE/FR/CH/NL/AT` boards) + [50 Hugging Face Datasets](https://huggingface.co/SkDataLabs) | `https://b2b.skdatalabs.com/mcp/b2b` | [b2b.skdatalabs.com/docs](https://b2b.skdatalabs.com/docs) |
 | **SKArbitra (`trade`)** | Public `$0.00` Polymarket CLOB V2 (`pUSD`) unsigned order templates (`0 bps` surcharge), NegRisk cross-venue spread scanner & router-allowlist EVM DEX quotes (`Velora Augustus v6.2`, `KyberSwap MetaAggregationRouterV2`) | `https://trade.skdatalabs.com/mcp` | [trade.skdatalabs.com](https://trade.skdatalabs.com) |
 
 ## Quick Verify (Zero-Key Reproducibility)
@@ -33,7 +33,8 @@ Open-source **zero-dependency pre-execution security firewalls**, authoritative 
 # 1. Run zero-dependency Solana SPL & Token-2022 binary TLV unit test suite (7/7 Node TAP tests)
 git clone https://github.com/Stayfinmatch/solana-agent-preflight-guard.git && cd solana-agent-preflight-guard && npm test
 
-# 2. Verify zero-custody Trading & Compliance Workers + deterministic static sample fixture
+# 2. Verify zero-custody Trading Worker, ERC-8004 on-chain proof & deterministic KYB sample fixture
 curl -sS https://trade.skdatalabs.com/health
+curl -sS https://api.skdatalabs.com/v1/agent/proof
 curl -sS "https://kyb.skdatalabs.com/v1/kyb/sanctions-check?sample=1"
 ```
