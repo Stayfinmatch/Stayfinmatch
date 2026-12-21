@@ -30,12 +30,11 @@ Open-source **zero-dependency pre-execution security firewalls**, authoritative 
 
 ## Quick Verify (Zero-Key CLI & Registry Proofs)
 
-```bash
-# 1. Run zero-dependency Solana SPL & Token-2022 binary TLV unit test suite (7/7 Node TAP tests)
-git clone https://github.com/Stayfinmatch/solana-agent-preflight-guard.git && cd solana-agent-preflight-guard && npm test
+Run the `7/7` zero-dependency Solana `Token-2022` binary TLV unit tests (in an isolated `/tmp` subshell), verify the active `v2.6.0` Official MCP Registry record, inspect the `ERC-8004` cryptographic proof, and query the deterministic KYB schema fixture (`macOS zsh` & `Linux bash` ready):
 
-# 2. Verify latest v2.6.0 Official MCP Registry record, ERC-8004 cryptographic proof & deterministic KYB fixture
-curl -sS "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.Stayfinmatch/skdatalabs-b2b-mcp&version=latest"
-curl -sS https://api.skdatalabs.com/v1/agent/proof
-curl -sS "https://kyb.skdatalabs.com/v1/kyb/sanctions-check?sample=1"
+```bash
+(rm -rf /tmp/skdl-verify && git clone -q https://github.com/Stayfinmatch/solana-agent-preflight-guard.git /tmp/skdl-verify && cd /tmp/skdl-verify && npm test && rm -rf /tmp/skdl-verify)
+curl -fsSL -w "\n" "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.Stayfinmatch/skdatalabs-b2b-mcp&version=latest"
+curl -fsSL -w "\n" "https://api.skdatalabs.com/v1/agent/proof"
+curl -fsSL -w "\n" "https://kyb.skdatalabs.com/v1/kyb/sanctions-check?sample=1"
 ```
