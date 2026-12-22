@@ -1,6 +1,6 @@
 # Stefan Kachevskii (`Stayfinmatch`) — SK Data Labs
 
-[![Combined npm Downloads](https://img.shields.io/badge/Total_npm_Downloads-11%2C435-cb3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/~skdatalabs)
+[![Combined npm Downloads](https://img.shields.io/badge/Total_npm_Downloads-12%2C867-cb3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/~skdatalabs)
 [![MCP Connector Card](https://img.shields.io/badge/MCP_Connector-io.github.Stayfinmatch-0f766e?style=for-the-badge)](https://glama.ai/mcp/connectors/io.github.Stayfinmatch/skdatalabs-b2b-mcp)
 [![Hugging Face Datasets](https://img.shields.io/badge/Hugging_Face-50_Public_Datasets-f59e0b?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/SkDataLabs)
 [![SKVerity ERC-8004](https://img.shields.io/badge/Base_ERC--8004-%231234430_SKVerity-8b5cf6?style=for-the-badge)](https://8004scan.io/agents/base/1234430)
